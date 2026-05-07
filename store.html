@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesotho Media Watch | Media Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <div class="logo">
+            <h1>🇱🇸 Lesotho Media Watch</h1>
+            <p>Independent Journalism | Broadcasting Excellence | Basotho Voice</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="booking.html">Book Studio</a></li>
+                <li><a href="store.html" class="active">Media Store</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="container">
+        <h1 class="page-title">🛒 Lesotho Media Pro Store</h1>
+        <p class="section-subtitle">Professional equipment and resources for Basotho journalists and content creators</p>
+
+        <!-- Product Grid - 3 Products -->
+        <div class="card-grid">
+            <!-- Product 1: Camera Equipment -->
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sony Camera">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Sony ZV-E10 Camera Kit</h3>
+                    <p class="product-desc">Perfect for vlogging, interviews, and news gathering. Includes 16-50mm lens, microphone, and 64GB memory card. Great for Basotho content creators.</p>
+                    <div class="product-price">M8,999.00</div>
+                    <button class="btn" onclick="addToCart('Sony ZV-E10 Camera Kit', 8999)">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2: Journalism Book -->
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Journalism Book">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Media Ethics in Lesotho</h3>
+                    <p class="product-desc">A practical guide for Basotho journalists covering fact-checking, responsible reporting, and digital security. Written by local media experts.</p>
+                    <div class="product-price">M185.00</div>
+                    <button class="btn" onclick="addToCart('Media Ethics in Lesotho Book', 185)">📚 Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3: Podcast Microphone -->
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1589903308908-71a2d979acb7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Microphone">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Fifine Podcast Mic Kit</h3>
+                    <p class="product-desc">USB dynamic microphone perfect for podcasting and voiceovers. Includes boom arm, pop filter, and all cables. Plug-and-play with any computer.</p>
+                    <div class="product-price">M950.00</div>
+                    <button class="btn" onclick="addToCart('Fifine Podcast Mic Kit', 950)">🎙️ Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Store Info -->
+        <div class="contact-box" style="margin-top: 20px;">
+            <h3>📦 Delivery & Returns - Lesotho</h3>
+            <p>🚚 Free delivery in Maseru on orders over M1,000 | M50 delivery fee for other districts</p>
+            <p>⏱️ Delivery time: 2-3 business days in Maseru | 5-7 days to other districts</p>
+            <p>🔄 14-day hassle-free returns | 📞 Call our store: +266 5222 5678</p>
+            <p>📧 Email: store@lesothomediawatch.co.ls</p>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2025 Lesotho Media Watch – Independent Journalism & Broadcasting Network. All Rights Reserved.</p>
+        <p>📍 Maseru, Lesotho | 🇱🇸 P.O. Box 1234, Kingsway Road | 📧 info@lesothomediawatch.co.ls</p>
+    </div>
+</footer>
+
+<!-- Cart Notification -->
+<div id="cartMessage" class="cart-message">✓ Item added to cart</div>
+
+<script>
+    function addToCart(productName, price) {
+        const message = document.getElementById('cartMessage');
+        const formattedPrice = price.toLocaleString('en-LS');
+        message.textContent = `✓ ${productName} added to cart - M${formattedPrice}`;
+        message.style.display = 'block';
+        
+        setTimeout(() => {
+            message.style.display = 'none';
+        }, 2500);
+        
+        console.log(`Added: ${productName} - M${price}`);
+    }
+</script>
+
+</body>
+</html>
